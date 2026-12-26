@@ -2,7 +2,7 @@
   "name": "sdk-worker-integration-test",
   "private": true,
   "scripts": {
-    "dev": "wrangler dev"
+    "dev": "node init && wrangler dev"
   },
   "dependencies": {
     "@cf-vibesdk/sdk": "file:../../.."
